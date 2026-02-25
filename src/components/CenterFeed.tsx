@@ -86,7 +86,7 @@ export default function CenterFeed() {
 
   return (
     <Stack spacing={2}>
-      {/* Create Post */}
+   
       <Card>
         <CardContent>
           <Stack direction="row" spacing={2} alignItems="center">
@@ -108,7 +108,7 @@ export default function CenterFeed() {
         </CardContent>
       </Card>
 
-      {/* Posts */}
+ 
       {posts.map((post) => (
         <Card key={post.id}>
           <CardContent>

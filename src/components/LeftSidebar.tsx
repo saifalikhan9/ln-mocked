@@ -16,7 +16,7 @@ import ViewWeekIcon from '@mui/icons-material/ViewWeek'
 export default function LeftSidebar() {
   return (
     <Stack spacing={2}>
-      {/* Profile Card */}
+ 
       <Card>
         <Box sx={{ p: 3, textAlign: 'center' }}>
           <Avatar sx={{ mx: 'auto', mb: 2 }}>
@@ -37,7 +37,7 @@ export default function LeftSidebar() {
         </Box>
       </Card>
 
-      {/* Stats Card */}
+
       <Card>
         <List disablePadding>
           <ListItemButton>
@@ -64,7 +64,6 @@ export default function LeftSidebar() {
         </List>
       </Card>
 
-      {/* Navigation Card */}
       <Card>
         <List disablePadding>
           <ListItemButton>

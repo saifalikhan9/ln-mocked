@@ -21,12 +21,12 @@ export default function Header() {
   return (
     <AppBar position="sticky" elevation={0}>
       <Toolbar sx={{ gap: 2 }}>
-        {/* Logo */}
+      
         <Typography variant="h6" sx={{ fontWeight: 700 }}>
           in
         </Typography>
 
-        {/* Search */}
+      
         <TextField
           placeholder="Search"
           size="small"
@@ -46,7 +46,7 @@ export default function Header() {
           }}
         />
 
-        {/* Right */}
+        
         <Box sx={{ display: 'flex', gap: 1, ml: 'auto' }}>
         <IconButton
       aria-label="Toggle theme"

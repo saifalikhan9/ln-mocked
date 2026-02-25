@@ -46,7 +46,7 @@ const SUGGESTIONS: SuggestionItem[] = [
 export default function RightSidebar() {
   return (
     <Stack spacing={2}>
-      {/* Trending */}
+    
       <Card>
         <CardContent>
           <Stack direction="row" spacing={1} alignItems="center" mb={2}>
@@ -83,7 +83,7 @@ export default function RightSidebar() {
         </CardContent>
       </Card>
 
-      {/* Suggestions */}
+
       <Card>
         <CardContent>
           <Typography variant="subtitle2" mb={2}>
@@ -129,7 +129,7 @@ export default function RightSidebar() {
         </CardContent>
       </Card>
 
-      {/* Footer */}
+  
       <Card>
         <CardContent>
           <Stack
